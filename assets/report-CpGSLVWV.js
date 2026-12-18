@@ -1,4 +1,4 @@
-import{a as e,c as t,d as n,f as r,i,l as a,r as o,s,u as c}from"./index-DQuo0493.js";var l={title:1,subtitle:2,section:3,header:4,text:5,wrap:6,muted:7,int:8,money:9,percent:10,date:11,totalLabel:12,totalInt:13,totalMoney:14,totalPercent:15},u=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+import{a as e,c as t,d as n,f as r,i,l as a,r as o,s,u as c}from"./index-BxpIOa45.js";var l={title:1,subtitle:2,section:3,header:4,text:5,wrap:6,muted:7,int:8,money:9,percent:10,date:11,totalLabel:12,totalInt:13,totalMoney:14,totalPercent:15},u=`<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">
 <numFmts count="2"><numFmt numFmtId="164" formatCode="&quot;Rp&quot;\\ #,##0"/><numFmt numFmtId="165" formatCode="dd/mm/yyyy"/></numFmts>
 <fonts count="6">
